@@ -1,5 +1,7 @@
 # Machine Learning Practice
 
+**Reviewer summary:** In-progress learning record. The synthetic 12,150-row dataset is deliberately messy, and completed sections demonstrate inspection, cleaning and evidence-checked EDA. Model training and evaluation remain pending; see the progress tracker for current completion.
+
 Solving ML problems LeetCode-style — one dataset, difficulty ramping from beginner to expert, every problem reviewed and scored before moving to the next.
 
 **Format:** each problem gets code review, bugs called out, a score out of 100, and a full re-attempt loop until it's correct. No solutions handed to me unless I ask.
@@ -33,3 +35,6 @@ See [Progress.md](Progress.md) for the running tracker and [Roadmap.md](Roadmap.
 ```
 pip install -r requirements.txt
 ```
+
+
+[Author profile](https://github.com/gaurav-nikam-ds)
